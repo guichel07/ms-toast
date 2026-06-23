@@ -1,7 +1,7 @@
 {
   "name": "tek-ms-toast",
   "private": false,
-  "version": "v1.0.2",
+  "version": "v1.0.3",
   "type": "module",
   "files": [
     "dist/"
